@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_app">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloIA"
+            style="@style/TituloMiInventario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ia_titulo"/>
+
+        <TextView
+            android:id="@+id/txtDescripcionIA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/ia_descripcion"
+            android:textColor="@color/texto_principal"/>
+
+        <EditText
+            android:id="@+id/edtConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="24dp"
+            android:gravity="top"
+            android:hint="@string/hint_consulta"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnPreguntar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_preguntar"
+            android:backgroundTint="@color/rosa_oscuro"/>
+
+        <TextView
+            android:id="@+id/txtRespuestaIA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:padding="20dp"
+            android:text="@string/ia_respuesta"
+            android:textColor="@color/texto_principal"
+            android:background="@color/rosa_pastel"/>
+
+        <Button
+            android:id="@+id/btnVolverIA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_volver"
+            android:backgroundTint="@color/rosa_principal"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">MiInventario</string>
+
+    <!-- Login -->
+    <string name="logo_text">MI</string>
+    <string name="logo_descripcion">Logo de MiInventario</string>
+    <string name="login_titulo">Bienvenida a MiInventario</string>
+    <string name="login_descripcion">Organiza tus productos con estilo</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_ingresar">INGRESAR</string>
+    <string name="texto_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="btn_ir_registro">CREAR CUENTA</string>
+
+    <!-- Registro -->
+    <string name="registro_titulo">Crear cuenta</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_confirmar">Confirmar contraseña</string>
+    <string name="registro_pregunta">¿Qué productos administrarás?</string>
+    <string name="opcion_almacen">Productos de almacén</string>
+    <string name="opcion_ropa">Ropa y accesorios</string>
+    <string name="aceptar_terminos">Acepto los términos y condiciones</string>
+    <string name="btn_registrar">REGISTRARME</string>
+
+    <!-- Lista -->
+    <string name="lista_titulo">Mis productos</string>
+    <string name="producto_uno">Arroz - 20 unidades - $1.500</string>
+    <string name="producto_dos">Leche - 15 unidades - $1.200</string>
+    <string name="producto_tres">Azúcar - 10 unidades - $1.400</string>
+    <string name="btn_agregar">AGREGAR PRODUCTO</string>
+    <string name="btn_ver_detalle">VER DETALLE</string>
+    <string name="btn_ir_ia">CONSULTAR ASISTENTE IA</string>
+
+    <!-- Agregar -->
+    <string name="agregar_titulo">Nuevo producto</string>
+    <string name="hint_producto">Nombre del producto</string>
+    <string name="hint_cantidad">Cantidad disponible</string>
+    <string name="hint_precio">Precio</string>
+    <string name="hint_categoria">Categoría</string>
+    <string name="btn_guardar">GUARDAR PRODUCTO</string>
+
+    <!-- Detalle -->
+    <string name="detalle_titulo">Detalle del producto</string>
+    <string name="detalle_nombre">Producto: Arroz</string>
+    <string name="detalle_cantidad">Cantidad: 20 unidades</string>
+    <string name="detalle_precio">Precio: $1.500</string>
+    <string name="detalle_categoria">Categoría: Abarrotes</string>
+    <string name="btn_editar">EDITAR</string>
+    <string name="btn_eliminar">ELIMINAR</string>
+
+    <!-- IA -->
+    <string name="ia_titulo">Asistente de inventario</string>
+    <string name="ia_descripcion">Consulta cómo organizar mejor tus productos.</string>
+    <string name="hint_consulta">Escribe tu pregunta</string>
+    <string name="btn_preguntar">PREGUNTAR</string>
+    <string name="ia_respuesta">Consejo: revisa semanalmente tus existencias y repón primero los productos con menor stock.</string>
+
+    <!-- Navegación y mensajes -->
+    <string name="btn_volver">VOLVER A PRODUCTOS</string>
+    <string name="mensaje_guardado">Producto de ejemplo guardado</string>
+    <string name="mensaje_eliminado">Acción de eliminación de ejemplo</string>
+    <string name="mensaje_ia">Esta es una respuesta de demostración</string>
+</resources>

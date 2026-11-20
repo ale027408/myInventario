@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Myinventario20" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rosa_principal</item>
+    </style>
+
+    <style name="TituloMiInventario">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/rosa_oscuro</item>
+    </style>
+
+</resources>

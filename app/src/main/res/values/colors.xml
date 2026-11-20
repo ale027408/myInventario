@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rosa_principal">#D96C9F</color>
+    <color name="rosa_pastel">#F8D7E5</color>
+    <color name="rosa_oscuro">#AD4778</color>
+    <color name="fondo_app">#FFF7FA</color>
+    <color name="fondo_tarjeta">#FFFFFF</color>
+    <color name="texto_principal">#693D55</color>
+    <color name="texto_secundario">#806B76</color>
+    <color name="blanco">#FFFFFF</color>
+</resources>
